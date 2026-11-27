@@ -1,21 +1,36 @@
-# Подбор короткого ника для Lichess
+# Lichess Nickname Finder
 
-Python-скрипт ищет короткие имена и проверяет наличие профилей через официальный API Lichess. Первая буква ника — английская; остальные символы — английские буквы или цифры.
+```text
+         ,//
+       _/ /
+     _/  /
+    /  _  \
+   /  /  \ \
+  |  |  o |  |
+  |  |    |  |
+   \  \__/  /
+    \      /
+     |    |
+    /______\
+   /________\
+```
 
-## Как запустить
+Find short Lichess usernames with a Python script using the official Lichess API. Names start with an English letter and contain only English letters and digits.
 
-1. Установите Python 3 с [python.org](https://www.python.org/downloads/).
-2. Скачайте файл `lichess_nick.py` из этого репозитория.
-3. Откройте терминал в папке с файлом и выполните:
+## Getting started
+
+1. Install Python 3 from [python.org](https://www.python.org/downloads/).
+2. Download `lichess_nick.py` from this repository.
+3. Open a terminal in the same folder and run:
 
 ```bash
 python lichess_nick.py
 ```
 
-В Windows вместо `python` можно использовать `py`. Для остановки нажмите Ctrl+C.
+On Windows, you can use `py lichess_nick.py` instead. Press Ctrl+C to stop.
 
-## Как работает поиск
+## How it works
 
-Скрипт проверяет все двухсимвольные варианты, затем до 1000 случайных трёхсимвольных. Он отправляет до 100 имён за запрос и ждёт минуту при ответе API 429.
+The script checks all two-character combinations, followed by up to 1,000 random three-character combinations. It checks up to 100 names per API request and waits 60 seconds if the API returns HTTP 429. It stops when it finds names without matching profiles.
 
-Если профиль не найден, скрипт покажет имя и остановится. **Это не гарантия, что имя доступно для регистрации**: оно может быть зарезервировано или занято закрытым аккаунтом. Проверьте имя на [странице регистрации Lichess](https://lichess.org/signup).
+**A missing profile does not guarantee that a username can be registered.** A name may be reserved or held by a closed account. Check the result on the [Lichess registration page](https://lichess.org/signup).
