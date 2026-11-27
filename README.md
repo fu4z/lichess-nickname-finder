@@ -1,17 +1,4 @@
-# Lichess Nickname Finder
-
-```text
-       /\
-      /  \_
-     |  o  \__
-     |   _    )
-     |  / `--'
-     |  \
-    /    \
-   /      \
-  /________\
-  |________|
-```
+# Lichess Nickname Finder ♞
 
 Find short Lichess usernames with a Python script using the official Lichess API. Names start with an English letter and contain only English letters and digits.
 
